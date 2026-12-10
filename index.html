@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101522">
+  <meta name="description" content="FALMEX Scientific Calculator Pro">
+  <title>FALMEX Scientific Calculator</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main class="calculator">
+
+  <header>
+    <h2>FALMEX</h2>
+    <p>SCIENTIFIC CALCULATOR PRO</p>
+  </header>
+
+  <section class="screen">
+    <div id="history"></div>
+    <input id="display" type="text" placeholder="0" readonly>
+    <div id="result"></div>
+  </section>
+
+  <div class="settings">
+    <button id="angle" onclick="toggleAngle()">DEG</button>
+    <button onclick="clearHistory()">CLEAR HISTORY</button>
+  </div>
+
+  <section class="buttons">
+    <button onclick="scientific('sin')">sin</button>
+    <button onclick="scientific('cos')">cos</button>
+    <button onclick="scientific('tan')">tan</button>
+    <button class="danger" onclick="clearAll()">AC</button>
+
+    <button onclick="scientific('sqrt')">√</button>
+    <button onclick="scientific('square')">x²</button>
+    <button onclick="scientific('log')">log</button>
+    <button onclick="scientific('ln')">ln</button>
+
+    <button onclick="add('(')">(</button>
+    <button onclick="add(')')">)</button>
+    <button onclick="add('π')">π</button>
+    <button onclick="add('/')">÷</button>
+
+    <button onclick="add('7')">7</button>
+    <button onclick="add('8')">8</button>
+    <button onclick="add('9')">9</button>
+    <button onclick="add('*')">×</button>
+
+    <button onclick="add('4')">4</button>
+    <button onclick="add('5')">5</button>
+    <button onclick="add('6')">6</button>
+    <button onclick="add('-')">−</button>
+
+    <button onclick="add('1')">1</button>
+    <button onclick="add('2')">2</button>
+    <button onclick="add('3')">3</button>
+    <button onclick="add('+')">+</button>
+
+    <button onclick="add('0')">0</button>
+    <button onclick="add('.')">.</button>
+    <button onclick="del()">DEL</button>
+    <button class="equal" onclick="calculate()">=</button>
+
+    <button onclick="add('%')">%</button>
+    <button onclick="add('^')">xʸ</button>
+    <button onclick="add('e')">e</button>
+    <button onclick="add('*-1')">±</button>
+  </section>
+
+  <footer>© 2026 FALMEX | ALL RIGHTS RESERVED</footer>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
