@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://felmata-adem.github.io/FALMEX-SCIENTIFIC-CALCULATOR/sitemap.xml
