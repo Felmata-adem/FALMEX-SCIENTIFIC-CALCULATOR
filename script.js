@@ -181,3 +181,10 @@ function scientific(type) {
 
   showResult(answer);
 }
+
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./sw.js")
+      .catch(error => console.log("Service Worker error:", error));
+  });
+}
